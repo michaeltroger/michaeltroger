@@ -27,4 +27,4 @@ I primarily code in **Kotlin**, leveraging **Kotlin Multiplatform (KMP)** and **
 - ⚡ Fun fact: Featured in a [Google promotion video](https://www.youtube.com/watch?v=u7srmOZyhDE)
 
 **Find me also on:**
-[Stack Overflow](https://stackoverflow.com/users/5155371/michael-troger) • [Google Developer](https://g.dev/michaeltroger) • [GitLab](https://gitlab.com/michaeltroger)
+[Stack Overflow](https://stackoverflow.com/users/michaeltroger) • [Google Developer](https://g.dev/michaeltroger) • [GitLab](https://gitlab.com/michaeltroger)
