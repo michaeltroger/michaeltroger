@@ -3,8 +3,7 @@
 
 ### 👋 Hi, I'm Michael Troger
 
-I'm a professional **Android Developer** from Austria.  
-I primarily code in **Kotlin**, leveraging **Kotlin Multiplatform (KMP)** and **Jetpack Compose**.
+I’m a professional **Mobile Developer** from Austria, specializing in **Android**. I primarily code in **Kotlin**, using **Jetpack Compose** and **Kotlin Multiplatform (KMP)** to build mobile apps for Android and iOS.
 
 ---
 
